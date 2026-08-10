@@ -1,0 +1,1049 @@
+{
+  "weekAnchorISO": "2026-07-26",
+
+  "ingredients": [
+    {
+      "name": "Butter",
+      "category": "dairy",
+      "defaultUnit": "g",
+      "isStaple": true,
+      "unitPrice": "0.016",
+      "icon": "🧈",
+      "packaging": { "amount": 25, "unit": "g", "pricePerPack": "0.40", "label": "25 g pat" }
+    },
+    { "name": "Salt",           "category": "spiceCondiment", "defaultUnit": "g",     "isStaple": true, "unitPrice": "0.001",  "icon": "🧂" },
+    { "name": "Olive oil",      "category": "grocery",        "defaultUnit": "ml",    "isStaple": true, "unitPrice": "0.008",  "icon": "🫒" },
+    {
+      "name": "Pasta",
+      "category": "grocery",
+      "defaultUnit": "g",
+      "unitPrice": "0.0024",
+      "icon": "🍝",
+      "packaging": { "amount": 500, "unit": "g", "pricePerPack": "1.20", "label": "500 g pack" }
+    },
+    { "name": "Rice",            "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.002",  "icon": "🍚" },
+    { "name": "Chicken",         "category": "meatFish",  "defaultUnit": "g",     "unitPrice": "0.012",  "icon": "🍗" },
+    { "name": "Ground beef",     "category": "meatFish",  "defaultUnit": "g",     "unitPrice": "0.011",  "icon": "🥩" },
+    { "name": "Tomato",          "category": "produce",   "defaultUnit": "g",     "unitPrice": "0.003",  "icon": "🍅" },
+    { "name": "Onion",           "category": "produce",   "defaultUnit": "piece", "unitPrice": "0.25",   "icon": "🧅" },
+    { "name": "Carrot",          "category": "produce",   "defaultUnit": "piece", "unitPrice": "0.20",   "icon": "🥕" },
+    { "name": "Potato",          "category": "produce",   "defaultUnit": "g",     "unitPrice": "0.0015", "icon": "🥔" },
+    { "name": "Egg",             "category": "produce",   "defaultUnit": "piece", "unitPrice": "0.30",   "icon": "🥚" },
+    { "name": "Lettuce",         "category": "produce",   "defaultUnit": "g",     "unitPrice": "0.006",  "icon": "🥬" },
+    { "name": "Cucumber",        "category": "produce",   "defaultUnit": "piece", "unitPrice": "0.80",   "icon": "🥒" },
+    { "name": "Bell pepper",     "category": "produce",   "defaultUnit": "piece", "unitPrice": "0.90",   "icon": "🫑" },
+    { "name": "Lentils",         "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.004",  "icon": "🫘" },
+    { "name": "Tuna (can)",      "category": "grocery",   "defaultUnit": "piece", "unitPrice": "1.20",   "icon": "🥫" },
+    { "name": "Grated cheese",   "category": "dairy",     "defaultUnit": "g",     "unitPrice": "0.012",  "icon": "🧀" },
+    { "name": "Cream",           "category": "dairy",     "defaultUnit": "ml",    "unitPrice": "0.004",  "icon": "🫗" },
+    { "name": "Bread",           "category": "bakery",    "defaultUnit": "g",     "unitPrice": "0.004",  "icon": "🍞" },
+    { "name": "Bacon",           "category": "meatFish",  "defaultUnit": "g",     "unitPrice": "0.02",   "icon": "🥓" },
+    { "name": "White beans",     "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.003",  "icon": "🫘" },
+    { "name": "Jam",             "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.006",  "icon": "🍓" },
+    { "name": "Ham",             "category": "meatFish",  "defaultUnit": "g",     "unitPrice": "0.02",   "icon": "🍖" },
+    { "name": "Rolled oats",     "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.004",  "icon": "🌾" },
+    { "name": "Milk",            "category": "dairy",     "defaultUnit": "ml",    "unitPrice": "0.001",  "icon": "🥛" },
+    { "name": "Honey",           "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.01",   "icon": "🍯" },
+    { "name": "Yogurt",          "category": "dairy",     "defaultUnit": "piece", "unitPrice": "0.40",   "icon": "🥣" },
+    { "name": "Granola",         "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.01",   "icon": "🥜" },
+    { "name": "Banana",          "category": "produce",   "defaultUnit": "piece", "unitPrice": "0.30",   "icon": "🍌" },
+    { "name": "Beef steak",      "category": "meatFish",  "defaultUnit": "g",     "unitPrice": "0.02",   "icon": "🥩" },
+    { "name": "Braising beef",   "category": "meatFish",  "defaultUnit": "g",     "unitPrice": "0.014",  "icon": "🥩" },
+    { "name": "Pepper",    "category": "spiceCondiment", "defaultUnit": "g", "isStaple": true, "unitPrice": "0.03",  "icon": "🫙" },
+    { "name": "Red wine",  "category": "grocery",        "defaultUnit": "ml",                  "unitPrice": "0.006", "icon": "🍷" },
+    { "name": "Paprika",   "category": "spiceCondiment", "defaultUnit": "g", "isStaple": true, "unitPrice": "0.03",  "icon": "🌶️" },
+    { "name": "Cumin",     "category": "spiceCondiment", "defaultUnit": "g", "isStaple": true, "unitPrice": "0.04",  "icon": "🌿" },
+    { "name": "Lemon",     "category": "produce",        "defaultUnit": "piece",               "unitPrice": "0.40",  "icon": "🍋" },
+    { "name": "Vinegar",   "category": "grocery",        "defaultUnit": "ml", "isStaple": true,"unitPrice": "0.004", "icon": "🫙" },
+    { "name": "Mustard",   "category": "spiceCondiment", "defaultUnit": "g",                   "unitPrice": "0.008", "icon": "🫙" },
+    { "name": "Garlic",           "category": "produce",  "defaultUnit": "piece", "unitPrice": "0.15",  "icon": "🧄" },
+    { "name": "Salmon fillet",    "category": "meatFish", "defaultUnit": "g",     "unitPrice": "0.025", "icon": "🐟" },
+    { "name": "Tortilla",         "category": "bakery",   "defaultUnit": "piece", "unitPrice": "0.30",  "icon": "🫓" }
+  ],
+
+  "recipes": [
+
+    {
+      "name": "Spaghetti bolognese",
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 20,
+          "totalMinutes": 40,
+          "shelfLifeDays": 3,
+          "ingredients": [
+            { "name": "Ground beef", "amount": 200, "unit": "g" },
+            { "name": "Pasta",       "amount": 250, "unit": "g" },
+            { "name": "Tomato",      "amount": 400, "unit": "g" },
+            { "name": "Onion",       "amount": 1,   "unit": "piece" },
+            { "name": "Olive oil",   "amount": 15,  "unit": "ml" },
+            { "name": "Salt",        "amount": 5,   "unit": "g" }
+          ],
+          "steps": [
+            {
+              "instruction": "Sear the onion, then the meat, over high heat.",
+              "minutes": 8,
+              "why": "Searing the meat over high heat builds most of the dish's flavor — that's where most of the aroma comes from.",
+              "science": "The Maillard reaction (browning) between amino acids and sugars, above ~140 °C, creates hundreds of aromatic compounds.",
+              "successSigns": ["The meat is browned, no longer grey", "The bottom of the pan browns slightly (fond)"],
+              "commonMistakes": ["Overcrowding the pan: the meat steams instead of browning", "Stirring constantly, which prevents browning"],
+              "tips": ["Pat the meat dry before searing it", "Cook in batches if the quantity is large"]
+            },
+            {
+              "instruction": "Add the tomato and simmer over low heat.",
+              "minutes": 20,
+              "why": "Simmering concentrates the flavors and tenderizes the meat.",
+              "science": "Slow evaporation reduces the sauce; the tomato's acidity mellows and the meat's collagen breaks down.",
+              "successSigns": ["The sauce coats the spoon", "A little oil beads on the surface"],
+              "commonMistakes": ["Heat too high, causing sticking", "Salting too early and too heavily before reduction"],
+              "substitutions": ["Passata or canned crushed tomatoes out of season"]
+            },
+            "Cook the pasta al dente and serve with the sauce."
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Roast chicken & potatoes",
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 20,
+          "totalMinutes": 80,
+          "shelfLifeDays": 3,
+          "ingredients": [
+            { "name": "Chicken", "amount": 300, "unit": "g" },
+            { "name": "Potato",  "amount": 500, "unit": "g" },
+            { "name": "Butter",  "amount": 20,  "unit": "g" },
+            { "name": "Salt",    "amount": 5,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["oven"] }
+        }
+      ]
+    },
+
+    {
+      "name": "Tuna salad",
+      "tags": ["cold"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 15,
+          "totalMinutes": 15,
+          "shelfLifeDays": 2,
+          "ingredients": [
+            { "name": "Tuna (can)", "amount": 2,   "unit": "piece" },
+            { "name": "Lettuce",    "amount": 150, "unit": "g" },
+            { "name": "Tomato",     "amount": 200, "unit": "g" },
+            { "name": "Cucumber",   "amount": 1,   "unit": "piece" },
+            { "name": "Olive oil",  "amount": 20,  "unit": "ml" },
+            { "name": "Salt",       "amount": 3,   "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true, "isTransportable": true }
+        }
+      ]
+    },
+
+    {
+      "name": "Egg fried rice",
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 20,
+          "totalMinutes": 30,
+          "shelfLifeDays": 3,
+          "ingredients": [
+            { "name": "Rice",   "amount": 200, "unit": "g" },
+            { "name": "Egg",    "amount": 2,   "unit": "piece" },
+            { "name": "Carrot", "amount": 1,   "unit": "piece" },
+            { "name": "Onion",  "amount": 1,   "unit": "piece" },
+            { "name": "Salt",   "amount": 3,   "unit": "g" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Lentil curry",
+      "tags": ["vegetarian"],
+      "defaultVariantLabel": "Spicy",
+      "variants": [
+        {
+          "label": "Mild",
+          "servings": 2,
+          "activeMinutes": 15,
+          "totalMinutes": 45,
+          "shelfLifeDays": 4,
+          "ingredients": [
+            { "name": "Lentils", "amount": 200, "unit": "g" },
+            { "name": "Onion",   "amount": 1,   "unit": "piece" },
+            { "name": "Tomato",  "amount": 300, "unit": "g" },
+            { "name": "Cream",   "amount": 100, "unit": "ml" },
+            { "name": "Salt",    "amount": 4,   "unit": "g" }
+          ]
+        },
+        {
+          "label": "Spicy",
+          "servings": 2,
+          "activeMinutes": 15,
+          "totalMinutes": 45,
+          "shelfLifeDays": 4,
+          "ingredients": [
+            { "name": "Lentils",     "amount": 200, "unit": "g" },
+            { "name": "Onion",       "amount": 1,   "unit": "piece" },
+            { "name": "Tomato",      "amount": 300, "unit": "g" },
+            { "name": "Cream",       "amount": 100, "unit": "ml" },
+            { "name": "Bell pepper", "amount": 1,   "unit": "piece" },
+            { "name": "Salt",        "amount": 4,   "unit": "g" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Cheese omelette",
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 10,
+          "totalMinutes": 15,
+          "shelfLifeDays": 2,
+          "ingredients": [
+            { "name": "Egg",           "amount": 3,  "unit": "piece" },
+            { "name": "Grated cheese", "amount": 80, "unit": "g" },
+            { "name": "Butter",        "amount": 10, "unit": "g" },
+            { "name": "Salt",          "amount": 2,  "unit": "g" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Pasta bake",
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 20,
+          "totalMinutes": 50,
+          "shelfLifeDays": 3,
+          "ingredients": [
+            { "name": "Pasta",         "amount": 250, "unit": "g" },
+            { "name": "Grated cheese", "amount": 100, "unit": "g" },
+            { "name": "Cream",         "amount": 150, "unit": "ml" },
+            { "name": "Butter",        "amount": 15,  "unit": "g" },
+            { "name": "Salt",          "amount": 4,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["oven"] }
+        }
+      ]
+    },
+
+    {
+      "name": "Vegetable soup",
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 20,
+          "totalMinutes": 40,
+          "shelfLifeDays": 4,
+          "ingredients": [
+            { "name": "Carrot", "amount": 2,   "unit": "piece" },
+            { "name": "Onion",  "amount": 1,   "unit": "piece" },
+            { "name": "Potato", "amount": 300, "unit": "g" },
+            { "name": "Tomato", "amount": 200, "unit": "g" },
+            { "name": "Salt",   "amount": 4,   "unit": "g" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Chicken sandwich",
+      "tags": ["cold", "sandwich"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 10,
+          "totalMinutes": 10,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Bread",   "amount": 150, "unit": "g" },
+            { "name": "Chicken", "amount": 100, "unit": "g" },
+            { "name": "Lettuce", "amount": 50,  "unit": "g" },
+            { "name": "Tomato",  "amount": 100, "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true, "isTransportable": true }
+        }
+      ]
+    },
+
+    {
+      "name": "Ham & butter sandwich",
+      "tags": ["cold", "sandwich"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 5,
+          "totalMinutes": 5,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Bread",  "amount": 150, "unit": "g" },
+            { "name": "Ham",    "amount": 60,  "unit": "g" },
+            { "name": "Butter", "amount": 15,  "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true, "isTransportable": true }
+        }
+      ]
+    },
+
+    {
+      "name": "Tuna & veg sandwich",
+      "tags": ["cold", "sandwich"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 8,
+          "totalMinutes": 8,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Bread",      "amount": 150, "unit": "g" },
+            { "name": "Tuna (can)", "amount": 1,   "unit": "piece" },
+            { "name": "Lettuce",    "amount": 40,  "unit": "g" },
+            { "name": "Tomato",     "amount": 60,  "unit": "g" },
+            { "name": "Mustard",    "amount": 5,   "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true, "isTransportable": true }
+        }
+      ]
+    },
+
+    {
+      "name": "Cheese & veg sandwich",
+      "tags": ["cold", "sandwich"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 5,
+          "totalMinutes": 5,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Bread",         "amount": 150, "unit": "g" },
+            { "name": "Grated cheese", "amount": 60,  "unit": "g" },
+            { "name": "Lettuce",       "amount": 40,  "unit": "g" },
+            { "name": "Tomato",        "amount": 60,  "unit": "g" },
+            { "name": "Butter",        "amount": 10,  "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true, "isTransportable": true }
+        }
+      ]
+    },
+
+    {
+      "name": "English breakfast",
+      "tags": ["breakfast"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 20,
+          "totalMinutes": 25,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Bacon",       "amount": 60,  "unit": "g" },
+            { "name": "Egg",         "amount": 2,   "unit": "piece" },
+            { "name": "White beans", "amount": 150, "unit": "g" },
+            { "name": "Bread",       "amount": 60,  "unit": "g" },
+            { "name": "Butter",      "amount": 10,  "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"] },
+          "steps": [
+            {
+              "instruction": "Cook the bacon in a pan, then the eggs in the rendered fat.",
+              "why": "The bacon fat flavors the eggs and saves you from adding extra fat.",
+              "successSigns": ["The bacon is golden and crispy", "The egg white is set, the yolk still runny"],
+              "commonMistakes": ["Heat too high, burning the bacon before it crisps"]
+            },
+            "Warm the beans over low heat.",
+            "Toast the bread and plate everything."
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "French-style toast",
+      "tags": ["breakfast"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 5,
+          "totalMinutes": 5,
+          "shelfLifeDays": 2,
+          "ingredients": [
+            { "name": "Bread",  "amount": 80, "unit": "g" },
+            { "name": "Butter", "amount": 15, "unit": "g" },
+            { "name": "Jam",    "amount": 30, "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true },
+          "steps": [
+            "Slice the bread.",
+            "Butter it and add the jam."
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "German-style breakfast",
+      "tags": ["breakfast"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 8,
+          "totalMinutes": 10,
+          "shelfLifeDays": 2,
+          "ingredients": [
+            { "name": "Bread",         "amount": 80, "unit": "g" },
+            { "name": "Ham",           "amount": 40, "unit": "g" },
+            { "name": "Grated cheese", "amount": 40, "unit": "g" },
+            { "name": "Egg",           "amount": 1,  "unit": "piece" }
+          ],
+          "constraints": { "canBeEatenCold": true },
+          "steps": [
+            "Arrange the bread, ham and cheese.",
+            "Add a hard-boiled egg."
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Banana & honey porridge",
+      "tags": ["breakfast"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 8,
+          "totalMinutes": 10,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Rolled oats", "amount": 60,  "unit": "g" },
+            { "name": "Milk",        "amount": 250, "unit": "ml" },
+            { "name": "Honey",       "amount": 15,  "unit": "g" },
+            { "name": "Banana",      "amount": 1,   "unit": "piece" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"] },
+          "steps": [
+            {
+              "instruction": "Cook the oats in the milk over low heat, stirring.",
+              "minutes": 6,
+              "why": "A gentle, stirred cook gives a creamy texture with no lumps or boiling over.",
+              "science": "The starch in the oats absorbs the hot liquid and swells (gelatinization), thickening the porridge.",
+              "successSigns": ["The mixture coats the spoon", "The texture is smooth, not runny"],
+              "commonMistakes": ["Heat too high: the milk boils over and sticks", "Not stirring: it catches on the bottom"],
+              "substitutions": ["Plant milk (oat, almond) instead of cow's milk"]
+            },
+            {
+              "instruction": "Off the heat, stir in the honey and banana.",
+              "why": "Adding honey off the heat preserves its flavor and aroma.",
+              "science": "High heat degrades honey's volatile aromatic compounds and enzymes.",
+              "substitutions": ["Maple syrup or sugar instead of honey", "Berries instead of banana"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Yogurt & granola bowl",
+      "tags": ["breakfast"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 5,
+          "totalMinutes": 5,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Yogurt",  "amount": 1,  "unit": "piece" },
+            { "name": "Granola", "amount": 50, "unit": "g" },
+            { "name": "Banana",  "amount": 1,  "unit": "piece" },
+            { "name": "Honey",   "amount": 10, "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true },
+          "steps": [
+            "Pour the yogurt.",
+            "Add granola, banana and honey."
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Pan-seared steak, pepper sauce",
+      "tags": ["Built-in recipes/Educational"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 15,
+          "totalMinutes": 25,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Beef steak", "amount": 300, "unit": "g" },
+            { "name": "Butter",     "amount": 20,  "unit": "g" },
+            { "name": "Pepper",     "amount": 5,   "unit": "g" },
+            { "name": "Cream",      "amount": 100, "unit": "ml" },
+            { "name": "Olive oil",  "amount": 10,  "unit": "ml" },
+            { "name": "Salt",       "amount": 5,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"] },
+          "steps": [
+            {
+              "instruction": "Take the steak out 30 min ahead, pat it dry, season with salt.",
+              "why": "Meat at room temperature and thoroughly dry sears better and cooks more evenly.",
+              "science": "Salt draws out surface proteins that, under heat, form a better crust.",
+              "commonMistakes": ["Searing cold, damp meat: it steams and turns grey instead of browning"]
+            },
+            {
+              "instruction": "Heat the pan very hot, sear 2–3 min per side.",
+              "minutes": 6,
+              "why": "Browning is what delivers most of the flavor.",
+              "science": "The Maillard reaction, above ~140 °C, creates grilled aromas and the brown crust.",
+              "successSigns": ["Brown, glossy crust", "The meat releases from the pan on its own"],
+              "commonMistakes": ["Pan not hot enough", "Flipping too soon or too often"],
+              "tips": ["Don't overcrowd the pan: the heat would drop"]
+            },
+            {
+              "instruction": "Rest the steak under foil, off the heat.",
+              "minutes": 5,
+              "why": "Resting keeps the meat juicy.",
+              "science": "Contracted fibers relax and reabsorb the juices pushed toward the center.",
+              "successSigns": ["Very little juice runs out when sliced"],
+              "commonMistakes": ["Slicing right away: the juice drains onto the plate"]
+            },
+            {
+              "instruction": "Deglaze with cracked pepper, add cream, reduce.",
+              "minutes": 4,
+              "why": "The browned bits stuck to the pan are concentrated flavor.",
+              "science": "Deglazing dissolves those caramelized bits with a liquid; the cream reduces and binds the sauce.",
+              "tips": ["Scrape the bottom with a spatula", "Taste and adjust the salt at the end of reduction"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Oven-roasted chicken & potatoes",
+      "tags": ["Built-in recipes/Educational"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 4,
+          "activeMinutes": 15,
+          "totalMinutes": 80,
+          "shelfLifeDays": 3,
+          "ingredients": [
+            { "name": "Chicken",    "amount": 500, "unit": "g" },
+            { "name": "Potato",     "amount": 400, "unit": "g" },
+            { "name": "Butter",     "amount": 30,  "unit": "g" },
+            { "name": "Garlic",     "amount": 2,   "unit": "piece" },
+            { "name": "Olive oil",  "amount": 15,  "unit": "ml" },
+            { "name": "Salt",       "amount": 8,   "unit": "g" },
+            { "name": "Pepper",     "amount": 3,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["oven"], "isTransportable": true },
+          "steps": [
+            {
+              "instruction": "Pat the chicken thoroughly dry, rub with butter, salt and pepper.",
+              "why": "Dry, fatty skin turns crispy; damp skin stays soft.",
+              "science": "Water has to evaporate before the skin can brown (Maillard).",
+              "tips": ["Salt generously, including inside the cavity"]
+            },
+            {
+              "instruction": "Roast at 200 °C (400 °F), arranging the potatoes around it.",
+              "minutes": 5,
+              "tips": ["The potatoes cook in the chicken's juices and fat"]
+            },
+            {
+              "instruction": "Roast about 1 hour, basting halfway through with the juices.",
+              "minutes": 60,
+              "why": "Basting feeds and browns the skin evenly.",
+              "science": "Hot fat conducts heat and speeds up browning.",
+              "successSigns": ["The juice running from the thigh is clear, not pink"],
+              "commonMistakes": ["Oven too cool: the skin won't crisp"]
+            },
+            {
+              "instruction": "Let rest 10 min before carving.",
+              "minutes": 10,
+              "why": "Resting redistributes the juices through the meat.",
+              "science": "The fibers relax and hold onto the water instead of releasing it.",
+              "variants": ["Leftovers are great cold in a salad or sandwich, easy to pack"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Braised beef with carrots",
+      "tags": ["Built-in recipes/Educational"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 4,
+          "activeMinutes": 20,
+          "totalMinutes": 150,
+          "shelfLifeDays": 4,
+          "ingredients": [
+            { "name": "Braising beef", "amount": 500, "unit": "g" },
+            { "name": "Carrot",        "amount": 3,   "unit": "piece" },
+            { "name": "Onion",         "amount": 1,   "unit": "piece" },
+            { "name": "Garlic",        "amount": 2,   "unit": "piece" },
+            { "name": "Red wine",      "amount": 200, "unit": "ml" },
+            { "name": "Olive oil",     "amount": 15,  "unit": "ml" },
+            { "name": "Salt",          "amount": 6,   "unit": "g" },
+            { "name": "Pepper",        "amount": 3,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"], "isTransportable": true },
+          "steps": [
+            {
+              "instruction": "Pat the cubed meat dry, sear it in batches.",
+              "minutes": 8,
+              "why": "Browning builds the dish's flavor.",
+              "science": "Maillard reaction; working in batches keeps the pan hot.",
+              "commonMistakes": ["Adding it all at once: the meat releases water and steams"]
+            },
+            {
+              "instruction": "Add the onion and garlic, sweat for 2 min.",
+              "minutes": 3
+            },
+            {
+              "instruction": "Deglaze with the red wine, scraping up the browned bits.",
+              "minutes": 3,
+              "why": "This recovers all the flavor stuck to the pan.",
+              "science": "The wine dissolves the fond; the alcohol evaporates and leaves its aroma behind.",
+              "tips": ["Let the wine reduce by half before adding water"]
+            },
+            {
+              "instruction": "Add the carrots, cover with water, simmer covered for 2 h.",
+              "minutes": 120,
+              "why": "A long, gentle cook makes the meat meltingly tender.",
+              "science": "The collagen in tough cuts turns to gelatin around 70–80 °C, over time.",
+              "successSigns": ["The meat shreds with a fork", "The sauce is lightly syrupy"],
+              "commonMistakes": ["Rolling boil: the meat dries out and toughens"]
+            },
+            {
+              "instruction": "Adjust the salt; even better reheated the next day.",
+              "why": "The flavors meld as it rests.",
+              "variants": ["Travels and reheats very well (airtight container)"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Lentil salad, mustard vinaigrette",
+      "tags": ["Built-in recipes/Educational", "cold"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 3,
+          "activeMinutes": 15,
+          "totalMinutes": 35,
+          "shelfLifeDays": 4,
+          "ingredients": [
+            { "name": "Lentils",    "amount": 200, "unit": "g" },
+            { "name": "Carrot",     "amount": 1,   "unit": "piece" },
+            { "name": "Onion",      "amount": 1,   "unit": "piece" },
+            { "name": "Mustard",    "amount": 10,  "unit": "g" },
+            { "name": "Vinegar",    "amount": 15,  "unit": "ml" },
+            { "name": "Olive oil",  "amount": 30,  "unit": "ml" },
+            { "name": "Salt",       "amount": 4,   "unit": "g" },
+            { "name": "Pepper",     "amount": 2,   "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true, "isTransportable": true },
+          "steps": [
+            {
+              "instruction": "Cook the lentils 20–25 min in UNsalted water.",
+              "minutes": 25,
+              "why": "Salt is only added at the end of cooking.",
+              "science": "Salt in the water toughens the skin of legumes and lengthens cooking time.",
+              "commonMistakes": ["Salting the water upfront: firm lentils with tough skins"]
+            },
+            {
+              "instruction": "Whisk the mustard and vinegar together, then drizzle in the oil.",
+              "why": "Pouring the oil in slowly creates an emulsified dressing.",
+              "science": "Mustard emulsifies: the oil disperses into fine droplets within the vinegar.",
+              "successSigns": ["Smooth, coating vinaigrette"],
+              "commonMistakes": ["Pouring in all the oil at once: the sauce splits"]
+            },
+            {
+              "instruction": "Drain, dress the warm lentils, add the carrot and onion.",
+              "why": "Warm, they absorb the dressing better.",
+              "science": "Starches soak up more dressing while still hot."
+            },
+            {
+              "instruction": "Serve chilled; keeps for several hours without refrigeration.",
+              "variants": ["Add feta, tuna or a hard-boiled egg to taste"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Yogurt-marinated chicken, Air Fryer",
+      "tags": ["Built-in recipes/Educational"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 15,
+          "totalMinutes": 45,
+          "shelfLifeDays": 2,
+          "ingredients": [
+            { "name": "Chicken",    "amount": 400, "unit": "g" },
+            { "name": "Yogurt",     "amount": 1,   "unit": "piece" },
+            { "name": "Paprika",    "amount": 5,   "unit": "g" },
+            { "name": "Cumin",      "amount": 3,   "unit": "g" },
+            { "name": "Garlic",     "amount": 2,   "unit": "piece" },
+            { "name": "Lemon",      "amount": 1,   "unit": "piece" },
+            { "name": "Olive oil",  "amount": 10,  "unit": "ml" },
+            { "name": "Salt",       "amount": 5,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["airfryer"] },
+          "steps": [
+            {
+              "instruction": "Mix yogurt, paprika, cumin, garlic, lemon juice and salt.",
+              "why": "The yogurt carries the spices and tenderizes the meat.",
+              "science": "Acidity (lemon, yogurt) relaxes the proteins; the yogurt helps the spices stick.",
+              "tips": ["\"Bloom\" the spices: mixing them into the oil first wakes up their aroma"]
+            },
+            {
+              "instruction": "Coat the chicken, marinate for 30 min.",
+              "minutes": 30,
+              "why": "Enough to add flavor without ruining the texture.",
+              "commonMistakes": ["Marinating for hours in the acid: the surface turns mealy"]
+            },
+            {
+              "instruction": "Air fry at 180 °C (350 °F), ~15 min, flipping partway.",
+              "minutes": 15,
+              "why": "The hot circulating air browns quickly with little fat.",
+              "science": "Strong convection dries and browns the surface while the inside stays juicy.",
+              "successSigns": ["Golden, lightly crisp outside", "Clear juices at the core"]
+            },
+            {
+              "instruction": "Squeeze a bit of lemon over it before serving.",
+              "why": "A touch of acidity balances the fat and lifts the dish.",
+              "science": "Acidity contrasts with the fat and brings out the spices."
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Creamy scrambled eggs",
+      "tags": ["Built-in recipes/Educational"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 8,
+          "totalMinutes": 8,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Egg",    "amount": 3,  "unit": "piece" },
+            { "name": "Butter", "amount": 15, "unit": "g" },
+            { "name": "Cream",  "amount": 20, "unit": "ml" },
+            { "name": "Salt",   "amount": 2,  "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"] },
+          "steps": [
+            {
+              "instruction": "Beat the eggs and season with salt.",
+              "why": "Salting before cooking gives more tender eggs.",
+              "science": "Salt loosens the proteins and limits their contraction."
+            },
+            {
+              "instruction": "Cook over low heat, stirring constantly.",
+              "minutes": 5,
+              "why": "Gentle heat is what gives the creaminess.",
+              "science": "Egg proteins coagulate from about 65 °C; too hot, they contract and release water.",
+              "successSigns": ["Small creamy curds form"],
+              "commonMistakes": ["High heat: dry, rubbery lumps"]
+            },
+            {
+              "instruction": "Remove from the heat while still slightly runny, stir in the cream.",
+              "why": "Cooking continues off the heat.",
+              "science": "Residual heat finishes the cooking; the cold cream stops it in its tracks."
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Pilaf rice",
+      "tags": ["Built-in recipes/Educational"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 10,
+          "totalMinutes": 25,
+          "shelfLifeDays": 3,
+          "ingredients": [
+            { "name": "Rice",   "amount": 200, "unit": "g" },
+            { "name": "Onion",  "amount": 1,   "unit": "piece" },
+            { "name": "Butter", "amount": 15,  "unit": "g" },
+            { "name": "Salt",   "amount": 4,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"] },
+          "steps": [
+            {
+              "instruction": "Sweat the onion in butter, add the rice, toast for 1 min.",
+              "minutes": 2,
+              "why": "Coating the rice in fat keeps the grains separate.",
+              "science": "The fatty film limits starch from clumping; the grain turns translucent.",
+              "successSigns": ["The grains turn glossy and pearly"]
+            },
+            {
+              "instruction": "Pour in 1.5 times its volume of boiling salted water.",
+              "why": "Getting the ratio right is the whole secret.",
+              "science": "Rice absorbs about 1.5 times its volume in water."
+            },
+            {
+              "instruction": "Cover, cook over low heat for 12 min without stirring.",
+              "minutes": 12,
+              "why": "Don't touch anything.",
+              "science": "Stirring releases starch and makes the rice sticky.",
+              "commonMistakes": ["Lifting the lid: steam escapes and cooking stops"]
+            },
+            {
+              "instruction": "Off the heat, rest covered for 5 min, then fluff.",
+              "minutes": 5,
+              "why": "Resting perfects the texture.",
+              "science": "Moisture redistributes; the grains finish swelling, firm and separate."
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Carrot velouté",
+      "tags": ["Built-in recipes/Educational"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 4,
+          "activeMinutes": 15,
+          "totalMinutes": 40,
+          "shelfLifeDays": 4,
+          "ingredients": [
+            { "name": "Carrot", "amount": 4,   "unit": "piece" },
+            { "name": "Onion",  "amount": 1,   "unit": "piece" },
+            { "name": "Potato", "amount": 150, "unit": "g" },
+            { "name": "Butter", "amount": 15,  "unit": "g" },
+            { "name": "Cream",  "amount": 50,  "unit": "ml" },
+            { "name": "Salt",   "amount": 5,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"] },
+          "steps": [
+            {
+              "instruction": "Sweat the onion and carrots in butter, without browning.",
+              "minutes": 6,
+              "why": "We're after softness, not color.",
+              "science": "Over low heat, vegetables release their sugars without browning; browned, they'd taste more bitter.",
+              "commonMistakes": ["Heat too high, scorching the vegetables"]
+            },
+            {
+              "instruction": "Cover with water, add the potato, cook for 25 min.",
+              "minutes": 25,
+              "why": "The potato thickens the velouté naturally.",
+              "science": "Its starch thickens the liquid without needing flour."
+            },
+            {
+              "instruction": "Blend until smooth, then finish with the cream.",
+              "why": "Blending plus fat equals a silky texture.",
+              "science": "Blending breaks down the fibers; the fat coats the palate and gives smoothness.",
+              "tips": ["Blend for a while for a truly smooth velouté"]
+            },
+            {
+              "instruction": "Adjust the salt; keeps and reheats well.",
+              "variants": ["A touch of cumin or a drizzle of flavored oil to finish"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Chicken & veg wrap",
+      "tags": ["Built-in recipes/Educational", "cold"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 15,
+          "totalMinutes": 15,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Tortilla",   "amount": 2,  "unit": "piece" },
+            { "name": "Chicken",    "amount": 150,"unit": "g" },
+            { "name": "Lettuce",    "amount": 40, "unit": "g" },
+            { "name": "Tomato",     "amount": 60, "unit": "g" },
+            { "name": "Cucumber",   "amount": 1,  "unit": "piece" },
+            { "name": "Yogurt",     "amount": 1,  "unit": "piece" },
+            { "name": "Lemon",      "amount": 1,  "unit": "piece" },
+            { "name": "Salt",       "amount": 2,  "unit": "g" }
+          ],
+          "constraints": { "requiresRefrigeration": true, "canBeEatenCold": true, "isTransportable": true },
+          "steps": [
+            {
+              "instruction": "Make a sauce: yogurt, lemon juice, salt.",
+              "why": "Acidity lightens up a yogurt-based sauce.",
+              "science": "The lemon balances the fat and lifts the whole dish."
+            },
+            {
+              "instruction": "Fill the tortilla, leaving a clear border.",
+              "tips": ["Don't overload the center so you can still roll it"]
+            },
+            {
+              "instruction": "Roll it up tight, folding in the sides.",
+              "why": "A tightly rolled wrap holds together and travels without falling apart.",
+              "science": "Tight rolling compacts the filling; folding the sides seals it shut.",
+              "commonMistakes": ["Too much filling: the tortilla splits"]
+            },
+            {
+              "instruction": "Wrap it up and keep it chilled until mealtime.",
+              "why": "Poultry and dairy need to be kept cold.",
+              "science": "These foods spoil quickly at room temperature: refrigeration is essential here."
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Microwave salmon fillet",
+      "tags": ["Built-in recipes/Educational"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 8,
+          "totalMinutes": 12,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Salmon fillet", "amount": 300, "unit": "g" },
+            { "name": "Lemon",         "amount": 1,   "unit": "piece" },
+            { "name": "Olive oil",     "amount": 10,  "unit": "ml" },
+            { "name": "Salt",          "amount": 4,   "unit": "g" },
+            { "name": "Pepper",        "amount": 2,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["microwave"] },
+          "steps": [
+            {
+              "instruction": "Place the salmon in a dish, drizzle with oil, salt and lemon.",
+              "tips": ["A covered dish keeps the moisture in"]
+            },
+            {
+              "instruction": "Cover and cook 3–4 min at medium power.",
+              "minutes": 4,
+              "why": "Gentle power avoids drying out the fish.",
+              "science": "At full power, the fibers contract all at once and squeeze out the water.",
+              "commonMistakes": ["Full power: dry, rubbery salmon"]
+            },
+            {
+              "instruction": "Let rest 2 min, covered.",
+              "minutes": 2,
+              "why": "Residual heat gently finishes the cooking.",
+              "science": "The center reaches the right temperature outside the microwave.",
+              "successSigns": ["The flesh flakes apart, still pearly at the center"]
+            }
+          ]
+        }
+      ]
+    }
+
+  ],
+
+  "template": {
+    "shoppingDay": 6,
+    "granularity": "perMeal",
+    "slots": [
+      { "key": { "dayOffset": 1, "meal": "lunch"  }, "isActive": true, "location": "home" },
+      { "key": { "dayOffset": 1, "meal": "dinner" }, "isActive": true, "location": "home" },
+      { "key": { "dayOffset": 2, "meal": "lunch"  }, "isActive": true, "location": "away" },
+      { "key": { "dayOffset": 2, "meal": "dinner" }, "isActive": true, "location": "home" },
+      { "key": { "dayOffset": 3, "meal": "lunch"  }, "isActive": true, "location": "home" },
+      { "key": { "dayOffset": 3, "meal": "dinner" }, "isActive": true, "location": "home" },
+      { "key": { "dayOffset": 4, "meal": "lunch"  }, "isActive": true, "location": "away" },
+      { "key": { "dayOffset": 4, "meal": "dinner" }, "isActive": true, "location": "home" },
+      { "key": { "dayOffset": 5, "meal": "lunch"  }, "isActive": true, "location": "home" }
+    ],
+    "prepMoments": [
+      {
+        "dayOffset": 0,
+        "label": "Sunday evening",
+        "covers": [
+          { "dayOffset": 1, "meal": "lunch"  },
+          { "dayOffset": 1, "meal": "dinner" },
+          { "dayOffset": 2, "meal": "lunch"  },
+          { "dayOffset": 2, "meal": "dinner" }
+        ]
+      },
+      {
+        "dayOffset": 2,
+        "label": "Tuesday evening",
+        "covers": [
+          { "dayOffset": 3, "meal": "lunch"  },
+          { "dayOffset": 3, "meal": "dinner" },
+          { "dayOffset": 4, "meal": "lunch"  },
+          { "dayOffset": 4, "meal": "dinner" }
+        ]
+      }
+    ],
+    "leftoverSlot": { "dayOffset": 5, "meal": "lunch" }
+  },
+
+  "preferences": {
+    "defaultPersons": 2,
+    "antiRedundancy": true,
+    "menuFilter": {
+      "includeTags": [],
+      "tagMatchMode": "any",
+      "excludeTags": [],
+      "origin": "any",
+      "requireCanBeEatenCold": false,
+      "excludeRequiresRefrigeration": false,
+      "favoritesOnly": false
+    }
+  },
+
+  "equipment": {
+    "homeCooking": ["oven", "stovetop", "microwave"],
+    "awayStorage": "fridge",
+    "awayReheat": ["microwave"]
+  }
+}

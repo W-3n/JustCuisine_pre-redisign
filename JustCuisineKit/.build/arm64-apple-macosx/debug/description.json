@@ -1,0 +1,1284 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.xctest/Contents/MacOS/JustCuisineKitPackageTests",
+      "packagePath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit",
+      "productName" : "JustCuisineKitPackageTests"
+    }
+  ],
+  "copyCommands" : {
+    "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit_JustCuisineKit.bundle/DefaultCatalog.fr.json" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Resources/DefaultCatalog.fr.json"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit_JustCuisineKit.bundle/DefaultCatalog.fr.json"
+        }
+      ]
+    }
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.JustCuisineKit-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/sources",
+      "importPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Configuration.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/DefaultCatalogDTO.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Enums.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Export.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Ingredient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Leftovers.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Plan.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Prompt.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Recipe.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/RecipeFilter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/RecipeImportDTO.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Shopping.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Timeline.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Units.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/BreakfastPlanner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/BudgetCalculator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/EquipmentFilter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/LeftoverManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/MenuGenerator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/PantryRoller.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/PersonalizationAdjustments.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/PlanDraft.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/QuantityCalculator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/RecipeCreationPromptBuilder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/RecipeMatcher.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/RestesPromptGenerator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/Scorer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/ShoppingListBuilder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/TimelineBuilder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/UnitConverter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/Utilities.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Ports/Catalog.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Ports/Ports.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/SampleData.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/UseCases/PlanningCoordinator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<JustCuisineKit-arm64-apple-macosx-debug.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "JustCuisineKit",
+      "moduleOutputPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules/JustCuisineKit.swiftmodule",
+      "objects" : [
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Configuration.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/DefaultCatalogDTO.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Enums.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Export.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Ingredient.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Leftovers.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Plan.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Prompt.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Recipe.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RecipeFilter.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RecipeImportDTO.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Shopping.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Timeline.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Units.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/BreakfastPlanner.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/BudgetCalculator.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/EquipmentFilter.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/LeftoverManager.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/MenuGenerator.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/PantryRoller.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/PersonalizationAdjustments.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/PlanDraft.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/QuantityCalculator.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RecipeCreationPromptBuilder.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RecipeMatcher.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RestesPromptGenerator.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Scorer.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/ShoppingListBuilder.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/TimelineBuilder.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/UnitConverter.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Utilities.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Catalog.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Ports.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/SampleData.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/PlanningCoordinator.swift.o",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j11",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+        "-module-cache-path",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/include/JustCuisineKit-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "justcuisinekit"
+      ],
+      "outputFileMapPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Configuration.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/DefaultCatalogDTO.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Enums.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Export.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Ingredient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Leftovers.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Plan.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Prompt.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Recipe.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RecipeFilter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RecipeImportDTO.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Shopping.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Timeline.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Units.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/BreakfastPlanner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/BudgetCalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/EquipmentFilter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/LeftoverManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/MenuGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/PantryRoller.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/PersonalizationAdjustments.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/PlanDraft.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/QuantityCalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RecipeCreationPromptBuilder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RecipeMatcher.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RestesPromptGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Scorer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/ShoppingListBuilder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/TimelineBuilder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/UnitConverter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Utilities.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Catalog.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Ports.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/SampleData.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/PlanningCoordinator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules/JustCuisineKit.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Configuration.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/DefaultCatalogDTO.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Enums.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Export.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Ingredient.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Leftovers.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Plan.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Prompt.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Recipe.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/RecipeFilter.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/RecipeImportDTO.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Shopping.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Timeline.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Units.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/BreakfastPlanner.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/BudgetCalculator.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/EquipmentFilter.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/LeftoverManager.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/MenuGenerator.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/PantryRoller.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/PersonalizationAdjustments.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/PlanDraft.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/QuantityCalculator.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/RecipeCreationPromptBuilder.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/RecipeMatcher.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/RestesPromptGenerator.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/Scorer.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/ShoppingListBuilder.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/TimelineBuilder.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/UnitConverter.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/Utilities.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Ports/Catalog.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Ports/Ports.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/SampleData.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/UseCases/PlanningCoordinator.swift",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.JustCuisineKitPackageTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/sources",
+      "importPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules/JustCuisineKitTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "JustCuisineKitPackageTests",
+      "moduleOutputPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules/JustCuisineKitPackageTests.swiftmodule",
+      "objects" : [
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j11",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/include/JustCuisineKitPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "justcuisinekit"
+      ],
+      "outputFileMapPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules/JustCuisineKitPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.JustCuisineKitTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitTests.build/sources",
+      "importPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Tests/JustCuisineKitTests/EngineTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules/JustCuisineKit.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "JustCuisineKitTests",
+      "moduleOutputPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules/JustCuisineKitTests.swiftmodule",
+      "objects" : [
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitTests.build/EngineTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j11",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "justcuisinekit"
+      ],
+      "outputFileMapPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitTests.build/EngineTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules/JustCuisineKitTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Tests/JustCuisineKitTests/EngineTests.swift"
+      ],
+      "tempsPath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "JustCuisineKit" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "JustCuisineKit",
+      "-package-name",
+      "justcuisinekit",
+      "-c",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Configuration.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/DefaultCatalogDTO.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Enums.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Export.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Ingredient.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Leftovers.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Plan.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Prompt.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Recipe.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/RecipeFilter.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/RecipeImportDTO.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Shopping.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Timeline.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Units.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/BreakfastPlanner.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/BudgetCalculator.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/EquipmentFilter.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/LeftoverManager.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/MenuGenerator.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/PantryRoller.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/PersonalizationAdjustments.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/PlanDraft.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/QuantityCalculator.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/RecipeCreationPromptBuilder.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/RecipeMatcher.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/RestesPromptGenerator.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/Scorer.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/ShoppingListBuilder.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/TimelineBuilder.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/UnitConverter.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/Utilities.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Ports/Catalog.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Ports/Ports.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/SampleData.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/UseCases/PlanningCoordinator.swift",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j11",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+      "-module-cache-path",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/include/JustCuisineKit-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "justcuisinekit",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "JustCuisineKitPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "JustCuisineKitPackageTests",
+      "-package-name",
+      "justcuisinekit",
+      "-c",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.derived/runner.swift",
+      "-I",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j11",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/include/JustCuisineKitPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "justcuisinekit",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "JustCuisineKitTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "JustCuisineKitTests",
+      "-package-name",
+      "justcuisinekit",
+      "-c",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Tests/JustCuisineKitTests/EngineTests.swift",
+      "-I",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j11",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "justcuisinekit",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "JustCuisineKit" : [
+
+    ],
+    "JustCuisineKitPackageTests" : [
+      "JustCuisineKitTests",
+      "JustCuisineKit"
+    ],
+    "JustCuisineKitTests" : [
+      "JustCuisineKit"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Configuration.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/DefaultCatalogDTO.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Enums.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Export.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Ingredient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Leftovers.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Plan.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Prompt.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Recipe.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/RecipeFilter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/RecipeImportDTO.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Shopping.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Timeline.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Domain/Units.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/BreakfastPlanner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/BudgetCalculator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/EquipmentFilter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/LeftoverManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/MenuGenerator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/PantryRoller.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/PersonalizationAdjustments.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/PlanDraft.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/QuantityCalculator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/RecipeCreationPromptBuilder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/RecipeMatcher.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/RestesPromptGenerator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/Scorer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/ShoppingListBuilder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/TimelineBuilder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/UnitConverter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Engine/Utilities.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Ports/Catalog.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/Ports/Ports.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/SampleData.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Sources/JustCuisineKit/UseCases/PlanningCoordinator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/sources"
+    },
+    "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/sources"
+    },
+    "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/BreakfastPlanner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/BudgetCalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Catalog.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Configuration.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/DefaultCatalogDTO.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Enums.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/EquipmentFilter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Export.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Ingredient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/LeftoverManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Leftovers.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/MenuGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/PantryRoller.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/PersonalizationAdjustments.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Plan.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/PlanDraft.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/PlanningCoordinator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Ports.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Prompt.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/QuantityCalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Recipe.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RecipeCreationPromptBuilder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RecipeFilter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RecipeImportDTO.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RecipeMatcher.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/RestesPromptGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/SampleData.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Scorer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Shopping.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/ShoppingListBuilder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Timeline.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/TimelineBuilder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/UnitConverter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Units.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/Utilities.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKit.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitTests.build/EngineTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.product/Objects.LinkFileList"
+    },
+    "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/Tests/JustCuisineKitTests/EngineTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitTests.build/sources"
+    },
+    "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

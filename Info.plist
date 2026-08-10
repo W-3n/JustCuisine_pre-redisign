@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Info.plist PARTIEL : ces clés sont FUSIONNÉES avec celles générées par
+	     Xcode (GENERATE_INFOPLIST_FILE = YES). Déclare le type de document
+	     JustCuisine pour que les fichiers .justcuisine reçus (AirDrop, Mail,
+	     Fichiers…) s'ouvrent directement dans l'app et soient importés. -->
+	<!-- Les fichiers reçus sont importés (copiés) dans l'app, pas édités sur
+	     place : on déclare donc explicitement l'absence d'ouverture « in place »
+	     pour lever l'avertissement de la console. -->
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<false/>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Recettes JustCuisine</string>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>LSHandlerRank</key>
+			<string>Owner</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>com.justcuisine.recipes</string>
+			</array>
+		</dict>
+	</array>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeIdentifier</key>
+			<string>com.justcuisine.recipes</string>
+			<key>UTTypeDescription</key>
+			<string>Recettes JustCuisine</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.json</string>
+			</array>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>justcuisine</string>
+				</array>
+				<key>public.mime-type</key>
+				<array>
+					<string>application/json</string>
+				</array>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,1049 @@
+{
+  "weekAnchorISO": "2026-07-26",
+
+  "ingredients": [
+    {
+      "name": "Beurre",
+      "category": "dairy",
+      "defaultUnit": "g",
+      "isStaple": true,
+      "unitPrice": "0.016",
+      "icon": "🧈",
+      "packaging": { "amount": 25, "unit": "g", "pricePerPack": "0.40", "label": "plaquette 25 g" }
+    },
+    { "name": "Sel",           "category": "spiceCondiment", "defaultUnit": "g",     "isStaple": true, "unitPrice": "0.001",  "icon": "🧂" },
+    { "name": "Huile d'olive", "category": "grocery",        "defaultUnit": "ml",    "isStaple": true, "unitPrice": "0.008",  "icon": "🫒" },
+    {
+      "name": "Pâtes",
+      "category": "grocery",
+      "defaultUnit": "g",
+      "unitPrice": "0.0024",
+      "icon": "🍝",
+      "packaging": { "amount": 500, "unit": "g", "pricePerPack": "1.20", "label": "paquet 500 g" }
+    },
+    { "name": "Riz",             "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.002",  "icon": "🍚" },
+    { "name": "Poulet",          "category": "meatFish",  "defaultUnit": "g",     "unitPrice": "0.012",  "icon": "🍗" },
+    { "name": "Bœuf haché",      "category": "meatFish",  "defaultUnit": "g",     "unitPrice": "0.011",  "icon": "🥩" },
+    { "name": "Tomate",          "category": "produce",   "defaultUnit": "g",     "unitPrice": "0.003",  "icon": "🍅" },
+    { "name": "Oignon",          "category": "produce",   "defaultUnit": "piece", "unitPrice": "0.25",   "icon": "🧅" },
+    { "name": "Carotte",         "category": "produce",   "defaultUnit": "piece", "unitPrice": "0.20",   "icon": "🥕" },
+    { "name": "Pomme de terre",  "category": "produce",   "defaultUnit": "g",     "unitPrice": "0.0015", "icon": "🥔" },
+    { "name": "Œuf",             "category": "produce",   "defaultUnit": "piece", "unitPrice": "0.30",   "icon": "🥚" },
+    { "name": "Salade",          "category": "produce",   "defaultUnit": "g",     "unitPrice": "0.006",  "icon": "🥬" },
+    { "name": "Concombre",       "category": "produce",   "defaultUnit": "piece", "unitPrice": "0.80",   "icon": "🥒" },
+    { "name": "Poivron",         "category": "produce",   "defaultUnit": "piece", "unitPrice": "0.90",   "icon": "🫑" },
+    { "name": "Lentilles",       "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.004",  "icon": "🫘" },
+    { "name": "Thon (boîte)",    "category": "grocery",   "defaultUnit": "piece", "unitPrice": "1.20",   "icon": "🥫" },
+    { "name": "Fromage râpé",    "category": "dairy",     "defaultUnit": "g",     "unitPrice": "0.012",  "icon": "🧀" },
+    { "name": "Crème",           "category": "dairy",     "defaultUnit": "ml",    "unitPrice": "0.004",  "icon": "🫗" },
+    { "name": "Pain",            "category": "bakery",    "defaultUnit": "g",     "unitPrice": "0.004",  "icon": "🍞" },
+    { "name": "Bacon",           "category": "meatFish",  "defaultUnit": "g",     "unitPrice": "0.02",   "icon": "🥓" },
+    { "name": "Haricots blancs", "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.003",  "icon": "🫘" },
+    { "name": "Confiture",       "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.006",  "icon": "🍓" },
+    { "name": "Jambon",          "category": "meatFish",  "defaultUnit": "g",     "unitPrice": "0.02",   "icon": "🍖" },
+    { "name": "Flocons d'avoine","category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.004",  "icon": "🌾" },
+    { "name": "Lait",            "category": "dairy",     "defaultUnit": "ml",    "unitPrice": "0.001",  "icon": "🥛" },
+    { "name": "Miel",            "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.01",   "icon": "🍯" },
+    { "name": "Yaourt",          "category": "dairy",     "defaultUnit": "piece", "unitPrice": "0.40",   "icon": "🥣" },
+    { "name": "Granola",         "category": "grocery",   "defaultUnit": "g",     "unitPrice": "0.01",   "icon": "🥜" },
+    { "name": "Banane",          "category": "produce",   "defaultUnit": "piece", "unitPrice": "0.30",   "icon": "🍌" },
+    { "name": "Steak de bœuf",   "category": "meatFish",  "defaultUnit": "g",     "unitPrice": "0.02",   "icon": "🥩" },
+    { "name": "Bœuf à mijoter",  "category": "meatFish",  "defaultUnit": "g",     "unitPrice": "0.014",  "icon": "🥩" },
+    { "name": "Poivre",    "category": "spiceCondiment", "defaultUnit": "g", "isStaple": true, "unitPrice": "0.03",  "icon": "🫙" },
+    { "name": "Vin rouge", "category": "grocery",        "defaultUnit": "ml",                  "unitPrice": "0.006", "icon": "🍷" },
+    { "name": "Paprika",   "category": "spiceCondiment", "defaultUnit": "g", "isStaple": true, "unitPrice": "0.03",  "icon": "🌶️" },
+    { "name": "Cumin",     "category": "spiceCondiment", "defaultUnit": "g", "isStaple": true, "unitPrice": "0.04",  "icon": "🌿" },
+    { "name": "Citron",    "category": "produce",        "defaultUnit": "piece",               "unitPrice": "0.40",  "icon": "🍋" },
+    { "name": "Vinaigre",  "category": "grocery",        "defaultUnit": "ml", "isStaple": true,"unitPrice": "0.004", "icon": "🫙" },
+    { "name": "Moutarde",  "category": "spiceCondiment", "defaultUnit": "g",                   "unitPrice": "0.008", "icon": "🫙" },
+    { "name": "Ail",              "category": "produce",  "defaultUnit": "piece", "unitPrice": "0.15",  "icon": "🧄" },
+    { "name": "Pavé de saumon",   "category": "meatFish", "defaultUnit": "g",     "unitPrice": "0.025", "icon": "🐟" },
+    { "name": "Tortilla",         "category": "bakery",   "defaultUnit": "piece", "unitPrice": "0.30",  "icon": "🫓" }
+  ],
+
+  "recipes": [
+
+    {
+      "name": "Pâtes bolognaise",
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 20,
+          "totalMinutes": 40,
+          "shelfLifeDays": 3,
+          "ingredients": [
+            { "name": "Bœuf haché",    "amount": 200, "unit": "g" },
+            { "name": "Pâtes",         "amount": 250, "unit": "g" },
+            { "name": "Tomate",        "amount": 400, "unit": "g" },
+            { "name": "Oignon",        "amount": 1,   "unit": "piece" },
+            { "name": "Huile d'olive", "amount": 15,  "unit": "ml" },
+            { "name": "Sel",           "amount": 5,   "unit": "g" }
+          ],
+          "steps": [
+            {
+              "instruction": "Faire revenir l'oignon puis la viande à feu vif.",
+              "minutes": 8,
+              "why": "Saisir la viande à feu vif développe le goût : c'est là que se forme l'essentiel des arômes du plat.",
+              "science": "La réaction de Maillard (dorage) entre acides aminés et sucres, au-dessus de ~140 °C, crée des centaines de composés aromatiques.",
+              "successSigns": ["La viande est dorée, plus grise", "Le fond de la poêle brunit légèrement (sucs)"],
+              "commonMistakes": ["Surcharger la poêle : la viande bout au lieu de dorer", "Remuer sans arrêt, ce qui empêche la coloration"],
+              "tips": ["Bien sécher la viande avant de la saisir", "Travailler en deux fois si la quantité est grande"]
+            },
+            {
+              "instruction": "Ajouter la tomate et laisser mijoter à feu doux.",
+              "minutes": 20,
+              "why": "Le mijotage concentre les saveurs et attendrit la viande.",
+              "science": "L'évaporation lente réduit la sauce ; l'acidité de la tomate s'adoucit et le collagène de la viande fond.",
+              "successSigns": ["La sauce nappe la cuillère", "L'huile perle légèrement en surface"],
+              "commonMistakes": ["Feu trop vif qui fait accrocher", "Saler trop tôt et trop fort avant réduction"],
+              "substitutions": ["Coulis ou tomates concassées en boîte hors saison"]
+            },
+            "Cuire les pâtes al dente et servir avec la sauce."
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Poulet rôti & pommes de terre",
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 20,
+          "totalMinutes": 80,
+          "shelfLifeDays": 3,
+          "ingredients": [
+            { "name": "Poulet",         "amount": 300, "unit": "g" },
+            { "name": "Pomme de terre", "amount": 500, "unit": "g" },
+            { "name": "Beurre",         "amount": 20,  "unit": "g" },
+            { "name": "Sel",            "amount": 5,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["oven"] }
+        }
+      ]
+    },
+
+    {
+      "name": "Salade de thon",
+      "tags": ["froid"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 15,
+          "totalMinutes": 15,
+          "shelfLifeDays": 2,
+          "ingredients": [
+            { "name": "Thon (boîte)",  "amount": 2,   "unit": "piece" },
+            { "name": "Salade",        "amount": 150, "unit": "g" },
+            { "name": "Tomate",        "amount": 200, "unit": "g" },
+            { "name": "Concombre",     "amount": 1,   "unit": "piece" },
+            { "name": "Huile d'olive", "amount": 20,  "unit": "ml" },
+            { "name": "Sel",           "amount": 3,   "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true, "isTransportable": true }
+        }
+      ]
+    },
+
+    {
+      "name": "Riz cantonais",
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 20,
+          "totalMinutes": 30,
+          "shelfLifeDays": 3,
+          "ingredients": [
+            { "name": "Riz",     "amount": 200, "unit": "g" },
+            { "name": "Œuf",     "amount": 2,   "unit": "piece" },
+            { "name": "Carotte", "amount": 1,   "unit": "piece" },
+            { "name": "Oignon",  "amount": 1,   "unit": "piece" },
+            { "name": "Sel",     "amount": 3,   "unit": "g" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Curry de lentilles",
+      "tags": ["végétarien"],
+      "defaultVariantLabel": "Épicé",
+      "variants": [
+        {
+          "label": "Doux",
+          "servings": 2,
+          "activeMinutes": 15,
+          "totalMinutes": 45,
+          "shelfLifeDays": 4,
+          "ingredients": [
+            { "name": "Lentilles", "amount": 200, "unit": "g" },
+            { "name": "Oignon",    "amount": 1,   "unit": "piece" },
+            { "name": "Tomate",    "amount": 300, "unit": "g" },
+            { "name": "Crème",     "amount": 100, "unit": "ml" },
+            { "name": "Sel",       "amount": 4,   "unit": "g" }
+          ]
+        },
+        {
+          "label": "Épicé",
+          "servings": 2,
+          "activeMinutes": 15,
+          "totalMinutes": 45,
+          "shelfLifeDays": 4,
+          "ingredients": [
+            { "name": "Lentilles", "amount": 200, "unit": "g" },
+            { "name": "Oignon",    "amount": 1,   "unit": "piece" },
+            { "name": "Tomate",    "amount": 300, "unit": "g" },
+            { "name": "Crème",     "amount": 100, "unit": "ml" },
+            { "name": "Poivron",   "amount": 1,   "unit": "piece" },
+            { "name": "Sel",       "amount": 4,   "unit": "g" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Omelette au fromage",
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 10,
+          "totalMinutes": 15,
+          "shelfLifeDays": 2,
+          "ingredients": [
+            { "name": "Œuf",          "amount": 3,  "unit": "piece" },
+            { "name": "Fromage râpé", "amount": 80, "unit": "g" },
+            { "name": "Beurre",       "amount": 10, "unit": "g" },
+            { "name": "Sel",          "amount": 2,  "unit": "g" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Gratin de pâtes",
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 20,
+          "totalMinutes": 50,
+          "shelfLifeDays": 3,
+          "ingredients": [
+            { "name": "Pâtes",        "amount": 250, "unit": "g" },
+            { "name": "Fromage râpé", "amount": 100, "unit": "g" },
+            { "name": "Crème",        "amount": 150, "unit": "ml" },
+            { "name": "Beurre",       "amount": 15,  "unit": "g" },
+            { "name": "Sel",          "amount": 4,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["oven"] }
+        }
+      ]
+    },
+
+    {
+      "name": "Soupe de légumes",
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 20,
+          "totalMinutes": 40,
+          "shelfLifeDays": 4,
+          "ingredients": [
+            { "name": "Carotte",        "amount": 2,   "unit": "piece" },
+            { "name": "Oignon",         "amount": 1,   "unit": "piece" },
+            { "name": "Pomme de terre", "amount": 300, "unit": "g" },
+            { "name": "Tomate",         "amount": 200, "unit": "g" },
+            { "name": "Sel",            "amount": 4,   "unit": "g" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Sandwich poulet",
+      "tags": ["froid", "sandwich"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 10,
+          "totalMinutes": 10,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Pain",   "amount": 150, "unit": "g" },
+            { "name": "Poulet", "amount": 100, "unit": "g" },
+            { "name": "Salade", "amount": 50,  "unit": "g" },
+            { "name": "Tomate", "amount": 100, "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true, "isTransportable": true }
+        }
+      ]
+    },
+
+    {
+      "name": "Sandwich jambon-beurre",
+      "tags": ["froid", "sandwich"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 5,
+          "totalMinutes": 5,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Pain",   "amount": 150, "unit": "g" },
+            { "name": "Jambon", "amount": 60,  "unit": "g" },
+            { "name": "Beurre", "amount": 15,  "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true, "isTransportable": true }
+        }
+      ]
+    },
+
+    {
+      "name": "Sandwich thon-crudités",
+      "tags": ["froid", "sandwich"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 8,
+          "totalMinutes": 8,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Pain",          "amount": 150, "unit": "g" },
+            { "name": "Thon (boîte)",  "amount": 1,   "unit": "piece" },
+            { "name": "Salade",        "amount": 40,  "unit": "g" },
+            { "name": "Tomate",        "amount": 60,  "unit": "g" },
+            { "name": "Moutarde",      "amount": 5,   "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true, "isTransportable": true }
+        }
+      ]
+    },
+
+    {
+      "name": "Sandwich fromage-crudités",
+      "tags": ["froid", "sandwich"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 5,
+          "totalMinutes": 5,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Pain",         "amount": 150, "unit": "g" },
+            { "name": "Fromage râpé", "amount": 60,  "unit": "g" },
+            { "name": "Salade",       "amount": 40,  "unit": "g" },
+            { "name": "Tomate",       "amount": 60,  "unit": "g" },
+            { "name": "Beurre",       "amount": 10,  "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true, "isTransportable": true }
+        }
+      ]
+    },
+
+    {
+      "name": "Petit-déjeuner anglais",
+      "tags": ["petit-déj"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 20,
+          "totalMinutes": 25,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Bacon",           "amount": 60,  "unit": "g" },
+            { "name": "Œuf",             "amount": 2,   "unit": "piece" },
+            { "name": "Haricots blancs", "amount": 150, "unit": "g" },
+            { "name": "Pain",            "amount": 60,  "unit": "g" },
+            { "name": "Beurre",          "amount": 10,  "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"] },
+          "steps": [
+            {
+              "instruction": "Cuire le bacon à la poêle, puis les œufs dans la graisse rendue.",
+              "why": "Le gras du bacon parfume les œufs et évite d'ajouter de la matière grasse.",
+              "successSigns": ["Le bacon est doré et croustillant", "Le blanc d'œuf est pris, le jaune encore coulant"],
+              "commonMistakes": ["Feu trop vif qui brûle le bacon avant qu'il ne croustille"]
+            },
+            "Réchauffer les haricots à feu doux.",
+            "Toaster le pain et dresser l'assiette."
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Tartines à la française",
+      "tags": ["petit-déj"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 5,
+          "totalMinutes": 5,
+          "shelfLifeDays": 2,
+          "ingredients": [
+            { "name": "Pain",      "amount": 80, "unit": "g" },
+            { "name": "Beurre",    "amount": 15, "unit": "g" },
+            { "name": "Confiture", "amount": 30, "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true },
+          "steps": [
+            "Trancher le pain.",
+            "Beurrer et ajouter la confiture."
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Petit-déjeuner allemand",
+      "tags": ["petit-déj"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 8,
+          "totalMinutes": 10,
+          "shelfLifeDays": 2,
+          "ingredients": [
+            { "name": "Pain",         "amount": 80, "unit": "g" },
+            { "name": "Jambon",       "amount": 40, "unit": "g" },
+            { "name": "Fromage râpé", "amount": 40, "unit": "g" },
+            { "name": "Œuf",          "amount": 1,  "unit": "piece" }
+          ],
+          "constraints": { "canBeEatenCold": true },
+          "steps": [
+            "Dresser pain, jambon et fromage.",
+            "Ajouter un œuf dur."
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Porridge banane-miel",
+      "tags": ["petit-déj"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 8,
+          "totalMinutes": 10,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Flocons d'avoine", "amount": 60,  "unit": "g" },
+            { "name": "Lait",             "amount": 250, "unit": "ml" },
+            { "name": "Miel",             "amount": 15,  "unit": "g" },
+            { "name": "Banane",           "amount": 1,   "unit": "piece" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"] },
+          "steps": [
+            {
+              "instruction": "Cuire les flocons dans le lait à feu doux en remuant.",
+              "minutes": 6,
+              "why": "Une cuisson douce et remuée donne une texture crémeuse sans grumeaux ni débordement.",
+              "science": "L'amidon des flocons absorbe le liquide chaud et gonfle (gélatinisation), ce qui épaissit le porridge.",
+              "successSigns": ["Le mélange nappe la cuillère", "La texture est onctueuse, pas liquide"],
+              "commonMistakes": ["Feu trop vif : le lait déborde et attache", "Ne pas remuer : ça accroche au fond"],
+              "substitutions": ["Lait végétal (avoine, amande) au lieu du lait de vache"]
+            },
+            {
+              "instruction": "Hors du feu, ajouter le miel et la banane.",
+              "why": "Ajouter le miel hors du feu préserve son goût et ses arômes.",
+              "science": "La chaleur forte dégrade les composés aromatiques volatils et les enzymes du miel.",
+              "substitutions": ["Sirop d'érable ou sucre à la place du miel", "Fruits rouges au lieu de la banane"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Bol yaourt & granola",
+      "tags": ["petit-déj"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 5,
+          "totalMinutes": 5,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Yaourt",  "amount": 1,  "unit": "piece" },
+            { "name": "Granola", "amount": 50, "unit": "g" },
+            { "name": "Banane",  "amount": 1,  "unit": "piece" },
+            { "name": "Miel",    "amount": 10, "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true },
+          "steps": [
+            "Verser le yaourt.",
+            "Ajouter granola, banane et miel."
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Steak poêlé, sauce au poivre",
+      "tags": ["Recettes de base/Pédagogiques"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 15,
+          "totalMinutes": 25,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Steak de bœuf", "amount": 300, "unit": "g" },
+            { "name": "Beurre",        "amount": 20,  "unit": "g" },
+            { "name": "Poivre",        "amount": 5,   "unit": "g" },
+            { "name": "Crème",         "amount": 100, "unit": "ml" },
+            { "name": "Huile d'olive", "amount": 10,  "unit": "ml" },
+            { "name": "Sel",           "amount": 5,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"] },
+          "steps": [
+            {
+              "instruction": "Sortir le steak 30 min avant, l'éponger, saler.",
+              "why": "Une viande à température et bien sèche saisit mieux et cuit plus régulièrement.",
+              "science": "Le sel dissout des protéines de surface qui, à la chaleur, forment une meilleure croûte.",
+              "commonMistakes": ["Saisir une viande froide et humide : elle bout et grise au lieu de dorer"]
+            },
+            {
+              "instruction": "Chauffer la poêle très chaude, saisir 2–3 min par face.",
+              "minutes": 6,
+              "why": "C'est la coloration qui donne l'essentiel du goût.",
+              "science": "La réaction de Maillard, au-dessus de ~140 °C, crée les arômes de grillé et la croûte brune.",
+              "successSigns": ["Croûte brune et brillante", "La viande se décolle seule de la poêle"],
+              "commonMistakes": ["Poêle pas assez chaude", "Retourner trop tôt ou trop souvent"],
+              "tips": ["Ne pas surcharger la poêle : la chaleur chuterait"]
+            },
+            {
+              "instruction": "Réserver le steak sous une feuille d'alu, hors du feu.",
+              "minutes": 5,
+              "why": "Le repos garde la viande juteuse.",
+              "science": "Les fibres contractées se détendent et réabsorbent les jus poussés vers le centre.",
+              "successSigns": ["À la découpe, très peu de jus s'écoule"],
+              "commonMistakes": ["Trancher tout de suite : le jus se vide dans l'assiette"]
+            },
+            {
+              "instruction": "Déglacer avec le poivre concassé, crémer, réduire.",
+              "minutes": 4,
+              "why": "Les sucs collés au fond sont du concentré de goût.",
+              "science": "Déglacer, c'est dissoudre ces sucs caramélisés avec un liquide ; la crème réduit et lie la sauce.",
+              "tips": ["Gratter le fond à la spatule", "Goûter et ajuster le sel en fin de réduction"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Poulet rôti au four & pommes de terre",
+      "tags": ["Recettes de base/Pédagogiques"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 4,
+          "activeMinutes": 15,
+          "totalMinutes": 80,
+          "shelfLifeDays": 3,
+          "ingredients": [
+            { "name": "Poulet",         "amount": 500, "unit": "g" },
+            { "name": "Pomme de terre", "amount": 400, "unit": "g" },
+            { "name": "Beurre",         "amount": 30,  "unit": "g" },
+            { "name": "Ail",            "amount": 2,   "unit": "piece" },
+            { "name": "Huile d'olive",  "amount": 15,  "unit": "ml" },
+            { "name": "Sel",            "amount": 8,   "unit": "g" },
+            { "name": "Poivre",         "amount": 3,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["oven"], "isTransportable": true },
+          "steps": [
+            {
+              "instruction": "Bien sécher le poulet, le frotter de beurre, sel et poivre.",
+              "why": "Une peau sèche et grasse devient croustillante ; une peau humide reste molle.",
+              "science": "L'eau doit s'évaporer avant que la peau ne puisse dorer (Maillard).",
+              "tips": ["Saler généreusement, y compris l'intérieur"]
+            },
+            {
+              "instruction": "Enfourner à 200 °C, disposer les pommes de terre autour.",
+              "minutes": 5,
+              "tips": ["Les pommes de terre cuisent dans le jus et la graisse du poulet"]
+            },
+            {
+              "instruction": "Rôtir environ 1 h, arroser à mi-cuisson avec le jus.",
+              "minutes": 60,
+              "why": "Arroser nourrit et dore la peau régulièrement.",
+              "science": "La matière grasse chaude conduit la chaleur et accélère le brunissage.",
+              "successSigns": ["Le jus qui s'écoule de la cuisse est clair, non rosé"],
+              "commonMistakes": ["Four trop doux : la peau ne croustille pas"]
+            },
+            {
+              "instruction": "Laisser reposer 10 min avant de découper.",
+              "minutes": 10,
+              "why": "Le repos redistribue les jus dans toute la chair.",
+              "science": "Les fibres se détendent et retiennent l'eau au lieu de la relâcher.",
+              "variants": ["Les restes se mangent froids en salade ou en sandwich, faciles à transporter"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Bœuf mijoté aux carottes",
+      "tags": ["Recettes de base/Pédagogiques"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 4,
+          "activeMinutes": 20,
+          "totalMinutes": 150,
+          "shelfLifeDays": 4,
+          "ingredients": [
+            { "name": "Bœuf à mijoter", "amount": 500, "unit": "g" },
+            { "name": "Carotte",        "amount": 3,   "unit": "piece" },
+            { "name": "Oignon",         "amount": 1,   "unit": "piece" },
+            { "name": "Ail",            "amount": 2,   "unit": "piece" },
+            { "name": "Vin rouge",      "amount": 200, "unit": "ml" },
+            { "name": "Huile d'olive",  "amount": 15,  "unit": "ml" },
+            { "name": "Sel",            "amount": 6,   "unit": "g" },
+            { "name": "Poivre",         "amount": 3,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"], "isTransportable": true },
+          "steps": [
+            {
+              "instruction": "Éponger la viande en cubes, la saisir par lots.",
+              "minutes": 8,
+              "why": "La coloration construit le goût du plat.",
+              "science": "Réaction de Maillard ; par lots pour ne pas faire tomber la température.",
+              "commonMistakes": ["Tout mettre d'un coup : la viande rend son eau et bout"]
+            },
+            {
+              "instruction": "Ajouter oignon et ail, faire suer 2 min.",
+              "minutes": 3
+            },
+            {
+              "instruction": "Déglacer au vin rouge en grattant les sucs.",
+              "minutes": 3,
+              "why": "On récupère tout le goût collé au fond.",
+              "science": "Le vin dissout les sucs ; l'alcool s'évapore et laisse ses arômes.",
+              "tips": ["Laisser réduire le vin de moitié avant d'ajouter l'eau"]
+            },
+            {
+              "instruction": "Ajouter carottes, couvrir d'eau, mijoter 2 h à couvert.",
+              "minutes": 120,
+              "why": "Une cuisson longue et douce rend la viande fondante.",
+              "science": "Le collagène des morceaux fermes se transforme en gélatine vers 70–80 °C, sur la durée.",
+              "successSigns": ["La viande s'effiloche à la fourchette", "La sauce est légèrement sirupeuse"],
+              "commonMistakes": ["Gros bouillons : la viande se dessèche et durcit"]
+            },
+            {
+              "instruction": "Rectifier le sel ; encore meilleur réchauffé le lendemain.",
+              "why": "Les saveurs se fondent au repos.",
+              "variants": ["Se transporte et se réchauffe très bien (boîte hermétique)"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Salade de lentilles, vinaigrette moutarde",
+      "tags": ["Recettes de base/Pédagogiques", "froid"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 3,
+          "activeMinutes": 15,
+          "totalMinutes": 35,
+          "shelfLifeDays": 4,
+          "ingredients": [
+            { "name": "Lentilles",     "amount": 200, "unit": "g" },
+            { "name": "Carotte",       "amount": 1,   "unit": "piece" },
+            { "name": "Oignon",        "amount": 1,   "unit": "piece" },
+            { "name": "Moutarde",      "amount": 10,  "unit": "g" },
+            { "name": "Vinaigre",      "amount": 15,  "unit": "ml" },
+            { "name": "Huile d'olive", "amount": 30,  "unit": "ml" },
+            { "name": "Sel",           "amount": 4,   "unit": "g" },
+            { "name": "Poivre",        "amount": 2,   "unit": "g" }
+          ],
+          "constraints": { "canBeEatenCold": true, "isTransportable": true },
+          "steps": [
+            {
+              "instruction": "Cuire les lentilles 20–25 min dans l'eau NON salée.",
+              "minutes": 25,
+              "why": "On sale seulement en fin de cuisson.",
+              "science": "Le sel dans l'eau durcit la peau des légumineuses et allonge la cuisson.",
+              "commonMistakes": ["Saler l'eau au départ : lentilles fermes et peaux dures"]
+            },
+            {
+              "instruction": "Émulsionner moutarde et vinaigre, puis l'huile en filet.",
+              "why": "Verser l'huile lentement crée une sauce liée.",
+              "science": "La moutarde émulsifie : l'huile se disperse en fines gouttelettes dans le vinaigre.",
+              "successSigns": ["Vinaigrette homogène et nappante"],
+              "commonMistakes": ["Verser toute l'huile d'un coup : la sauce tranche"]
+            },
+            {
+              "instruction": "Égoutter, assaisonner les lentilles tièdes, ajouter carotte et oignon.",
+              "why": "Tièdes, elles s'imprègnent mieux.",
+              "science": "Les féculents absorbent davantage la vinaigrette quand ils sont chauds."
+            },
+            {
+              "instruction": "Servir frais ; tient plusieurs heures sans réfrigérateur.",
+              "variants": ["Ajouter feta, thon ou œuf dur selon l'envie"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Poulet mariné au yaourt, Air Fryer",
+      "tags": ["Recettes de base/Pédagogiques"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 15,
+          "totalMinutes": 45,
+          "shelfLifeDays": 2,
+          "ingredients": [
+            { "name": "Poulet",        "amount": 400, "unit": "g" },
+            { "name": "Yaourt",        "amount": 1,   "unit": "piece" },
+            { "name": "Paprika",       "amount": 5,   "unit": "g" },
+            { "name": "Cumin",         "amount": 3,   "unit": "g" },
+            { "name": "Ail",           "amount": 2,   "unit": "piece" },
+            { "name": "Citron",        "amount": 1,   "unit": "piece" },
+            { "name": "Huile d'olive", "amount": 10,  "unit": "ml" },
+            { "name": "Sel",           "amount": 5,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["airfryer"] },
+          "steps": [
+            {
+              "instruction": "Mélanger yaourt, paprika, cumin, ail, jus de citron, sel.",
+              "why": "Le yaourt porte les épices et attendrit la viande.",
+              "science": "L'acidité (citron, yaourt) détend les protéines ; le yaourt fait adhérer les épices.",
+              "tips": ["Faire « fleurir » les épices : les mélanger d'abord à l'huile réveille leurs arômes"]
+            },
+            {
+              "instruction": "Enrober le poulet, laisser mariner 30 min.",
+              "minutes": 30,
+              "why": "Assez pour parfumer, pas trop pour la texture.",
+              "commonMistakes": ["Mariner des heures dans l'acide : la surface devient farineuse"]
+            },
+            {
+              "instruction": "Cuire à l'Air Fryer 180 °C, ~15 min, en retournant.",
+              "minutes": 15,
+              "why": "L'air chaud pulsé dore vite avec peu de gras.",
+              "science": "La convection forte assèche la surface et la brunit ; l'intérieur reste juteux.",
+              "successSigns": ["Extérieur doré et légèrement croustillant", "Jus clair à cœur"]
+            },
+            {
+              "instruction": "Presser un filet de citron avant de servir.",
+              "why": "Une pointe d'acidité équilibre le gras et réveille le plat.",
+              "science": "L'acidité contraste avec le gras et fait ressortir les épices."
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Œufs brouillés crémeux",
+      "tags": ["Recettes de base/Pédagogiques"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 1,
+          "activeMinutes": 8,
+          "totalMinutes": 8,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Œuf",   "amount": 3,  "unit": "piece" },
+            { "name": "Beurre","amount": 15, "unit": "g" },
+            { "name": "Crème", "amount": 20, "unit": "ml" },
+            { "name": "Sel",   "amount": 2,  "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"] },
+          "steps": [
+            {
+              "instruction": "Battre les œufs et les saler.",
+              "why": "Saler avant la cuisson donne des œufs plus tendres.",
+              "science": "Le sel écarte les protéines et limite leur contraction."
+            },
+            {
+              "instruction": "Cuire à feu doux en remuant sans arrêt.",
+              "minutes": 5,
+              "why": "La douceur donne le crémeux.",
+              "science": "Les protéines de l'œuf coagulent dès ~65 °C ; trop chaud, elles se rétractent et rendent de l'eau.",
+              "successSigns": ["De petits plis crémeux se forment"],
+              "commonMistakes": ["Feu vif : grumeaux secs et caoutchouteux"]
+            },
+            {
+              "instruction": "Retirer du feu encore baveux, ajouter la crème.",
+              "why": "La cuisson continue hors du feu.",
+              "science": "La chaleur résiduelle finit la cuisson ; la crème froide la stoppe net."
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Riz pilaf",
+      "tags": ["Recettes de base/Pédagogiques"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 10,
+          "totalMinutes": 25,
+          "shelfLifeDays": 3,
+          "ingredients": [
+            { "name": "Riz",    "amount": 200, "unit": "g" },
+            { "name": "Oignon", "amount": 1,   "unit": "piece" },
+            { "name": "Beurre", "amount": 15,  "unit": "g" },
+            { "name": "Sel",    "amount": 4,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"] },
+          "steps": [
+            {
+              "instruction": "Suer l'oignon au beurre, ajouter le riz, nacrer 1 min.",
+              "minutes": 2,
+              "why": "Enrober le riz de matière grasse garde les grains détachés.",
+              "science": "Le film gras limite le collage de l'amidon ; le grain devient translucide.",
+              "successSigns": ["Les grains brillent et deviennent nacrés"]
+            },
+            {
+              "instruction": "Verser 1,5 fois son volume d'eau bouillante salée.",
+              "why": "Le bon ratio, c'est tout le secret.",
+              "science": "Le riz absorbe environ 1,5 fois son volume d'eau."
+            },
+            {
+              "instruction": "Couvrir, cuire à feu doux 12 min sans remuer.",
+              "minutes": 12,
+              "why": "On ne touche à rien.",
+              "science": "Remuer libère l'amidon et rend le riz collant.",
+              "commonMistakes": ["Soulever le couvercle : la vapeur s'échappe et la cuisson s'arrête"]
+            },
+            {
+              "instruction": "Hors du feu, reposer 5 min à couvert, puis égrener.",
+              "minutes": 5,
+              "why": "Le repos parfait la texture.",
+              "science": "L'humidité se répartit ; les grains finissent de gonfler, fermes et séparés."
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Velouté de carottes",
+      "tags": ["Recettes de base/Pédagogiques"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 4,
+          "activeMinutes": 15,
+          "totalMinutes": 40,
+          "shelfLifeDays": 4,
+          "ingredients": [
+            { "name": "Carotte",        "amount": 4,   "unit": "piece" },
+            { "name": "Oignon",         "amount": 1,   "unit": "piece" },
+            { "name": "Pomme de terre", "amount": 150, "unit": "g" },
+            { "name": "Beurre",         "amount": 15,  "unit": "g" },
+            { "name": "Crème",          "amount": 50,  "unit": "ml" },
+            { "name": "Sel",            "amount": 5,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["stovetop"] },
+          "steps": [
+            {
+              "instruction": "Suer oignon et carottes au beurre, sans colorer.",
+              "minutes": 6,
+              "why": "On cherche la douceur, pas la coloration.",
+              "science": "À feu doux, les légumes libèrent leurs sucres sans brunir ; colorés, ils seraient plus amers.",
+              "commonMistakes": ["Feu trop vif qui roussit les légumes"]
+            },
+            {
+              "instruction": "Couvrir d'eau, ajouter la pomme de terre, cuire 25 min.",
+              "minutes": 25,
+              "why": "La pomme de terre lie le velouté naturellement.",
+              "science": "Son amidon épaissit le liquide sans farine."
+            },
+            {
+              "instruction": "Mixer finement, puis monter à la crème.",
+              "why": "Mixage + matière grasse = texture soyeuse.",
+              "science": "Le mixage casse les fibres ; le gras enrobe le palais et donne l'onctuosité.",
+              "tips": ["Mixer longtemps pour un velouté vraiment lisse"]
+            },
+            {
+              "instruction": "Rectifier le sel ; se conserve et se réchauffe bien.",
+              "variants": ["Une pointe de cumin ou un filet d'huile parfumée en finition"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Wrap poulet & crudités",
+      "tags": ["Recettes de base/Pédagogiques", "froid"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 15,
+          "totalMinutes": 15,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Tortilla",      "amount": 2,  "unit": "piece" },
+            { "name": "Poulet",        "amount": 150,"unit": "g" },
+            { "name": "Salade",        "amount": 40, "unit": "g" },
+            { "name": "Tomate",        "amount": 60, "unit": "g" },
+            { "name": "Concombre",     "amount": 1,  "unit": "piece" },
+            { "name": "Yaourt",        "amount": 1,  "unit": "piece" },
+            { "name": "Citron",        "amount": 1,  "unit": "piece" },
+            { "name": "Sel",           "amount": 2,  "unit": "g" }
+          ],
+          "constraints": { "requiresRefrigeration": true, "canBeEatenCold": true, "isTransportable": true },
+          "steps": [
+            {
+              "instruction": "Préparer une sauce : yaourt, jus de citron, sel.",
+              "why": "L'acidité allège une sauce à base de yaourt.",
+              "science": "Le citron équilibre le gras et relève l'ensemble."
+            },
+            {
+              "instruction": "Garnir la tortilla en laissant une bordure libre.",
+              "tips": ["Ne pas surcharger le centre pour pouvoir rouler"]
+            },
+            {
+              "instruction": "Rouler bien serré en repliant les côtés.",
+              "why": "Un wrap serré tient et se transporte sans s'ouvrir.",
+              "science": "Le serrage compacte la garniture ; repliez les côtés pour fermer.",
+              "commonMistakes": ["Trop de garniture : la tortilla craque"]
+            },
+            {
+              "instruction": "Emballer et garder au frais jusqu'au repas.",
+              "why": "Volaille et laitage se conservent au froid.",
+              "science": "Ces aliments se dégradent vite à température ambiante : réfrigérateur indispensable ici."
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "Pavé de saumon au micro-ondes",
+      "tags": ["Recettes de base/Pédagogiques"],
+      "variants": [
+        {
+          "label": "std",
+          "servings": 2,
+          "activeMinutes": 8,
+          "totalMinutes": 12,
+          "shelfLifeDays": 1,
+          "ingredients": [
+            { "name": "Pavé de saumon", "amount": 300, "unit": "g" },
+            { "name": "Citron",         "amount": 1,   "unit": "piece" },
+            { "name": "Huile d'olive",  "amount": 10,  "unit": "ml" },
+            { "name": "Sel",            "amount": 4,   "unit": "g" },
+            { "name": "Poivre",         "amount": 2,   "unit": "g" }
+          ],
+          "constraints": { "requiredEquipment": ["microwave"] },
+          "steps": [
+            {
+              "instruction": "Poser le saumon dans un plat, huiler, saler, citronner.",
+              "tips": ["Un plat couvert garde l'humidité"]
+            },
+            {
+              "instruction": "Couvrir et cuire 3–4 min à puissance moyenne.",
+              "minutes": 4,
+              "why": "Une puissance douce évite un poisson sec.",
+              "science": "À pleine puissance, les fibres se contractent d'un coup et expulsent l'eau.",
+              "commonMistakes": ["Pleine puissance : saumon sec et caoutchouteux"]
+            },
+            {
+              "instruction": "Laisser reposer 2 min à couvert.",
+              "minutes": 2,
+              "why": "La chaleur résiduelle finit la cuisson en douceur.",
+              "science": "Le cœur atteint la bonne température hors du four à micro-ondes.",
+              "successSigns": ["La chair se détache en pétales, encore nacrée au centre"]
+            }
+          ]
+        }
+      ]
+    }
+
+  ],
+
+  "template": {
+    "shoppingDay": 6,
+    "granularity": "perMeal",
+    "slots": [
+      { "key": { "dayOffset": 1, "meal": "lunch"  }, "isActive": true, "location": "home" },
+      { "key": { "dayOffset": 1, "meal": "dinner" }, "isActive": true, "location": "home" },
+      { "key": { "dayOffset": 2, "meal": "lunch"  }, "isActive": true, "location": "away" },
+      { "key": { "dayOffset": 2, "meal": "dinner" }, "isActive": true, "location": "home" },
+      { "key": { "dayOffset": 3, "meal": "lunch"  }, "isActive": true, "location": "home" },
+      { "key": { "dayOffset": 3, "meal": "dinner" }, "isActive": true, "location": "home" },
+      { "key": { "dayOffset": 4, "meal": "lunch"  }, "isActive": true, "location": "away" },
+      { "key": { "dayOffset": 4, "meal": "dinner" }, "isActive": true, "location": "home" },
+      { "key": { "dayOffset": 5, "meal": "lunch"  }, "isActive": true, "location": "home" }
+    ],
+    "prepMoments": [
+      {
+        "dayOffset": 0,
+        "label": "Dimanche soir",
+        "covers": [
+          { "dayOffset": 1, "meal": "lunch"  },
+          { "dayOffset": 1, "meal": "dinner" },
+          { "dayOffset": 2, "meal": "lunch"  },
+          { "dayOffset": 2, "meal": "dinner" }
+        ]
+      },
+      {
+        "dayOffset": 2,
+        "label": "Mardi soir",
+        "covers": [
+          { "dayOffset": 3, "meal": "lunch"  },
+          { "dayOffset": 3, "meal": "dinner" },
+          { "dayOffset": 4, "meal": "lunch"  },
+          { "dayOffset": 4, "meal": "dinner" }
+        ]
+      }
+    ],
+    "leftoverSlot": { "dayOffset": 5, "meal": "lunch" }
+  },
+
+  "preferences": {
+    "defaultPersons": 2,
+    "antiRedundancy": true,
+    "menuFilter": {
+      "includeTags": [],
+      "tagMatchMode": "any",
+      "excludeTags": [],
+      "origin": "any",
+      "requireCanBeEatenCold": false,
+      "excludeRequiresRefrigeration": false,
+      "favoritesOnly": false
+    }
+  },
+
+  "equipment": {
+    "homeCooking": ["oven", "stovetop", "microwave"],
+    "awayStorage": "fridge",
+    "awayReheat": ["microwave"]
+  }
+}

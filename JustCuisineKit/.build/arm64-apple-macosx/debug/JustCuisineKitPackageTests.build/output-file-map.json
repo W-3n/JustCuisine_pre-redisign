@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/primary.swiftdeps"
+  },
+  "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.derived/runner.swift": {
+    "dependencies": "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/runner.d",
+    "object": "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Volumes/CREATIVE 1/Programes lourds/JustCuisine/JustCuisine-app/JustCuisineKit/.build/arm64-apple-macosx/debug/JustCuisineKitPackageTests.build/runner.dia"
+  }
+}
